@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Alumno</title>
+    <link rel="stylesheet" href="styles-registro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <!-- Header del formulario con logo e icono en esquinas -->
+            <div class="form-header">
+                <img src="../logo.png" alt="Logo UFM" class="corner-logo left-corner">
+                <i class="fas fa-user-graduate corner-icon right-corner"></i>
+                <div class="header-title">
+                    <h2>Registro de alumno</h2>
+                </div>
+            </div>
+
+            <!-- Formulario -->
+            <form id="registroAlumnoForm" class="registro-form">
+                <div class="input-group">
+                    <label for="numeroControl">Número de control</label>
+                    <input type="text" id="numeroControl" name="numeroControl" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="curp">CURP</label>
+                    <input type="text" id="curp" name="curp" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="nombreAlumno">Nombre</label>
+                    <input type="text" id="nombreAlumno" name="nombreAlumno" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="apellidoPaternoAlumno">Apellido Paterno</label>
+                    <input type="text" id="apellidoPaternoAlumno" name="apellidoPaternoAlumno" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="apellidoMaternoAlumno">Apellido Materno</label>
+                    <input type="text" id="apellidoMaternoAlumno" name="apellidoMaternoAlumno" required>
+                </div>
+
+                <!-- Botones -->
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-user-plus"></i>
+                        Registrar alumno
+                    </button>
+                    <a href="../2_menu/menu-horizontal.html" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i>
+                        Regresar
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script-registro-alumno.js"></script>
+</body>
+</html>

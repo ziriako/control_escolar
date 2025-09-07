@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Profesor</title>
+    <link rel="stylesheet" href="styles-registro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <!-- Header del formulario con logo e icono en esquinas -->
+            <div class="form-header">
+                <img src="../logo.png" alt="Logo UFM" class="corner-logo left-corner">
+                <i class="fas fa-chalkboard-teacher corner-icon right-corner"></i>
+                
+                <div class="header-title">
+                    <h2>Registro de profesor</h2>
+                </div>
+            </div>
+
+            <!-- Formulario -->
+            <form id="registroProfesorForm" class="registro-form">
+                <div class="input-group">
+                    <label for="numeroEmpleado">Número de empleado</label>
+                    <input type="text" id="numeroEmpleado" name="numeroEmpleado" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="nombreProfesor">Nombre</label>
+                    <input type="text" id="nombreProfesor" name="nombreProfesor" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="apellidoPaternoProfesor">Apellido Paterno</label>
+                    <input type="text" id="apellidoPaternoProfesor" name="apellidoPaternoProfesor" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="apellidoMaternoProfesor">Apellido Materno</label>
+                    <input type="text" id="apellidoMaternoProfesor" name="apellidoMaternoProfesor" required>
+                </div>
+
+                <!-- Botones -->
+                <div class="form-buttons">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-user-plus"></i>
+                        Registrar profesor
+                    </button>
+                    <a href="../2_menu/menu-horizontal.html" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i>
+                        Regresar
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script-registro-profesor.js"></script>
+</body>
+</html>

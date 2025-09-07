@@ -1,0 +1,221 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Barra de navegación */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #597da0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+/* Menú principal */
+.menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Items del menú */
+.menu-item {
+    position: relative;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.menu-link:hover {
+    background-color: #4141a8;
+}
+
+.menu-link i:first-child {
+    font-size: 18px;
+    width: 20px;
+}
+
+.menu-link .fa-chevron-down {
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+/* Submenú (oculto por defecto) */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 0 0 8px 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    z-index: 1001;
+}
+
+.submenu-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    color: #333;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.submenu-link:last-child {
+    border-bottom: none;
+}
+
+.submenu-link:hover {
+    background-color: #f8f9fa;
+}
+
+/* Iconos específicos para las opciones */
+.crear-icon {
+    color: #28a745 !important; /* Verde */
+}
+
+.editar-icon {
+    color: #ffc107 !important; /* Amarillo */
+}
+
+.eliminar-icon {
+    color: #dc3545 !important; /* Rojo */
+}
+
+.submenu-link i {
+    font-size: 14px;
+    width: 18px;
+    text-align: center;
+}
+
+/* Mostrar submenú al pasar el mouse */
+.menu-item.dropdown:hover .submenu {
+    display: block;
+}
+
+.menu-item.dropdown:hover .menu-link {
+    background-color: #4141a8;
+}
+
+/* Efectos hover específicos */
+.submenu-link:hover .crear-icon {
+    color: #218838 !important;
+}
+
+.submenu-link:hover .editar-icon {
+    color: #e0a800 !important;
+}
+
+.submenu-link:hover .eliminar-icon {
+    color: #c82333 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+    }
+    
+    .menu-link {
+        padding: 15px 20px;
+        justify-content: center;
+    }
+    
+    .submenu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+    
+    .submenu-link {
+        padding-left: 40px;
+        justify-content: flex-start;
+    }
+}
+
+/* Espacio para el menú fijo */
+body {
+    padding-top: 60px;
+}
+
+/* Estilos para el contenido principal */
+.content {
+    padding: 40px 20px;
+    text-align: center;
+    min-height: calc(100vh - 140px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Contenedor del logo */
+.logo-container {
+    margin-bottom: 30px;
+}
+
+.page-logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 3px solid #597da0;
+}
+
+.content h1 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.content p {
+    color: #666;
+    font-size: 18px;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+/* Responsive para el contenido */
+@media (max-width: 768px) {
+    .content {
+        padding: 30px 15px;
+        min-height: calc(100vh - 120px);
+    }
+    
+    .page-logo {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .content h1 {
+        font-size: 24px;
+    }
+    
+    .content p {
+        font-size: 16px;
+    }
+}

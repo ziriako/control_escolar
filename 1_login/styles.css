@@ -1,0 +1,279 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f4f4f4;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 100vh;
+
+    margin: 0;
+
+}
+
+
+
+.login-container {
+
+    background-color: #fff;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    width: 300px;
+
+    text-align: center;
+
+}
+
+
+
+h2 {
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.input-group {
+
+    margin-bottom: 15px;
+
+    text-align: left;
+
+}
+
+
+
+label {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+}
+
+
+
+input {
+
+    width: 100%;
+
+    padding: 8px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #ccc;
+
+    border-radius: 4px;
+
+}
+
+
+
+button {
+
+    width: 100%;
+
+    padding: 10px;
+
+    background-color: #597da0;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 4px;
+
+    cursor: pointer;
+
+}
+
+
+
+button:hover {
+
+    background-color: #4141a8;
+
+}
+
+
+
+.error-message {
+
+    color: red;
+
+    margin-top: 10px;
+
+    display: none;
+
+}
+
+.user-icon {
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.user-icon i {
+
+    font-size: 60px; /* Tamaño del ícono */
+
+    color: #597da0; /* Color del ícono (verde) */
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/*----------------css menu  ------------------*/
+
+
+
+/* Estilos generales */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f4f4f4;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    height: 100vh;
+
+    margin: 0;
+
+}
+
+
+
+.button-container {
+
+    display: flex;
+
+    gap: 20px;
+
+}
+
+
+
+/* Estilos base para los botones */
+
+.btn {
+
+    background-color: #597da0; /* Color base del botón */
+
+    color: white;
+
+    border: none;
+
+    width: 5cm; /* Ancho de 5cm */
+
+    height: 5cm; /* Alto de 5cm */
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border-radius: 8px; /* Bordes redondeados */
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+
+.btn:hover {
+
+    background-color: #4141a8; /* Color al pasar el mouse */
+
+}
+
+
+
+/* Estilos específicos para cada botón */
+
+.btn-crear {
+
+    background-color: #28a745; /* Verde */
+
+}
+
+
+
+.btn-crear:hover {
+
+    background-color: #218838; /* Verde oscuro al pasar el mouse */
+
+}
+
+
+
+.btn-editar {
+
+    background-color: #ffc107; /* Amarillo */
+
+}
+
+
+
+.btn-editar:hover {
+
+    background-color: #e0a800; /* Amarillo oscuro al pasar el mouse */
+
+}
+
+
+
+.btn-eliminar {
+
+    background-color: #dc3545; /* Rojo */
+
+}
+
+
+
+.btn-eliminar:hover {
+
+    background-color: #c82333; /* Rojo oscuro al pasar el mouse */
+
+}
+
+
+
+/* Estilos para los íconos */
+
+.btn i {
+
+    font-size: 40px; /* Tamaño del ícono */
+
+}
